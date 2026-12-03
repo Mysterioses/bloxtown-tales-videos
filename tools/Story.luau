@@ -77,7 +77,7 @@ function S.car(cf, color, parent)
 end
 
 -------------------------------------------------- characters
-S.FACE = {happy = 28999228, shock = 7074893, grin = 616380929, smile = 12145366, nervous = 7317793, evil = 8329679, angry = 7074836, uwu = 15432080}
+S.FACE = {happy = 28999175, shock = 7074882, grin = 616395480, smile = 12145059, nervous = 7317606, evil = 8329438, angry = 7074827, uwu = 15431991}
 
 local function weldTo(p, base, off)
 	p.CFrame = base.CFrame * off

@@ -123,7 +123,7 @@ function S.char(spec)
 			offs[x({Size = Vector3.new(1.32, 0.42, 1.32), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.55, -0.03)
 			offs[x({Size = Vector3.new(1.34, 1.5, 0.25), Color = hc, Name = "HairBack"})] = CFrame.new(0, -0.05, -0.62)
 		else
-			offs[x({Size = Vector3.new(1.34, 0.45, 1.34), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.58, -0.03)
+			offs[x({Size = Vector3.new(1.34, 0.36, 1.34), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.54, 0.03)
 			offs[x({Size = Vector3.new(1.34, 0.22, 0.3), Color = hc, Name = "Fringe"})] = CFrame.new(0, 0.45, 0.58) * A(-15, 0, 0)
 		end
 	end
@@ -186,7 +186,7 @@ function S.pose(m, cf, pose)
 	end
 	local head = m.Head
 	m.FakeHead.CFrame = head.CFrame * CFrame.new(0, 0.05, 0)
-	for p, o in S._offs[m] do p.CFrame = m.FakeHead.CFrame * CFrame.Angles(0, math.pi, 0) * o end
+	for _, p in m.Extras:GetChildren() do local o = p:GetAttribute("ox"); if o then p.CFrame = m.FakeHead.CFrame * CFrame.Angles(0, math.pi, 0) * o end end
 	return m
 end
 

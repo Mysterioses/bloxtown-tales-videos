@@ -117,41 +117,41 @@ function S.char(spec)
 	if spec.hair then
 		local hc = spec.hair.color or Color3.fromRGB(110, 65, 35)
 		if spec.hair.kind == "bun" then
-			offs[x({Size = Vector3.new(2.6, 0.7, 1.5), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.62, -0.05)
-			offs[x({Shape = Enum.PartType.Ball, Size = Vector3.new(1.1, 1.1, 1.1), Color = hc, Name = "Bun"})] = CFrame.new(0, 1.15, -0.3)
+			offs[x({Size = Vector3.new(1.32, 0.42, 1.32), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.55, -0.03)
+			offs[x({Shape = Enum.PartType.Ball, Size = Vector3.new(0.7, 0.7, 0.7), Color = hc, Name = "Bun"})] = CFrame.new(0, 0.9, -0.3)
 		elseif spec.hair.kind == "long" then
-			offs[x({Size = Vector3.new(2.6, 0.7, 1.5), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.62, -0.05)
-			offs[x({Size = Vector3.new(2.6, 2.2, 0.4), Color = hc, Name = "HairBack"})] = CFrame.new(0, -0.2, -0.72)
+			offs[x({Size = Vector3.new(1.32, 0.42, 1.32), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.55, -0.03)
+			offs[x({Size = Vector3.new(1.34, 1.5, 0.25), Color = hc, Name = "HairBack"})] = CFrame.new(0, -0.05, -0.62)
 		else
-			offs[x({Size = Vector3.new(2.6, 0.8, 1.5), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.65, -0.05)
-			offs[x({Size = Vector3.new(2.6, 0.5, 0.5), Color = hc, Name = "Fringe"})] = CFrame.new(0, 0.55, 0.55) * A(-20, 0, 0)
+			offs[x({Size = Vector3.new(1.34, 0.45, 1.34), Color = hc, Name = "Hair"})] = CFrame.new(0, 0.58, -0.03)
+			offs[x({Size = Vector3.new(1.34, 0.22, 0.3), Color = hc, Name = "Fringe"})] = CFrame.new(0, 0.45, 0.58) * A(-15, 0, 0)
 		end
 	end
 	if spec.hat then
 		local k, c = spec.hat.kind, spec.hat.color or Color3.fromRGB(220, 30, 40)
 		if k == "headband" then
-			offs[x({Size = Vector3.new(2.66, 0.3, 1.56), Color = c, Name = "Band"})] = CFrame.new(0, 0.35, 0)
+			offs[x({Size = Vector3.new(1.38, 0.2, 1.38), Color = c, Name = "Band"})] = CFrame.new(0, 0.33, 0)
 		elseif k == "beanie" then
-			offs[x({Size = Vector3.new(2.7, 1.0, 1.6), Color = c, Name = "Beanie"})] = CFrame.new(0, 0.75, 0)
-			offs[x({Size = Vector3.new(2.75, 0.3, 1.65), Color = c:Lerp(Color3.new(1,1,1), 0.25), Name = "Cuff"})] = CFrame.new(0, 0.3, 0)
+			offs[x({Size = Vector3.new(1.38, 0.6, 1.38), Color = c, Name = "Beanie"})] = CFrame.new(0, 0.62, 0)
+			offs[x({Size = Vector3.new(1.42, 0.2, 1.42), Color = c:Lerp(Color3.new(1,1,1), 0.25), Name = "Cuff"})] = CFrame.new(0, 0.33, 0)
 		elseif k == "party" then
 			local p = x({Size = Vector3.new(1, 1, 1), Color = c, Name = "PartyHat"})
-			local mm = Instance.new("SpecialMesh"); mm.MeshType = Enum.MeshType.FileMesh; mm.MeshId = "rbxassetid://1033714"; mm.Scale = Vector3.new(0.9, 1.4, 0.9); mm.VertexColor = Vector3.new(c.R, c.G, c.B); mm.Parent = p
-			offs[p] = CFrame.new(0, 1.55, 0) * A(0, 0, -8)
+			local mm = Instance.new("SpecialMesh"); mm.MeshType = Enum.MeshType.FileMesh; mm.MeshId = "rbxassetid://1033714"; mm.Scale = Vector3.new(0.45, 0.65, 0.45); mm.VertexColor = Vector3.new(c.R, c.G, c.B); mm.Parent = p
+			offs[p] = CFrame.new(0, 1.0, 0) * A(0, 0, -8)
 		elseif k == "top" then
-			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(0.15, 2.2, 2.2), Color = c, Name = "Brim"})] = CFrame.new(0, 0.62, 0) * A(0, 0, 90)
-			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(1.6, 1.5, 1.5), Color = c, Name = "Top"})] = CFrame.new(0, 1.45, 0) * A(0, 0, 90)
-			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(0.3, 1.55, 1.55), Color = Color3.fromRGB(200, 30, 40), Name = "Ribbon"})] = CFrame.new(0, 0.85, 0) * A(0, 0, 90)
+			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(0.1, 1.7, 1.7), Color = c, Name = "Brim"})] = CFrame.new(0, 0.62, 0) * A(0, 0, 90)
+			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(1.0, 1.05, 1.05), Color = c, Name = "Top"})] = CFrame.new(0, 1.15, 0) * A(0, 0, 90)
+			offs[x({Shape = Enum.PartType.Cylinder, Size = Vector3.new(0.22, 1.08, 1.08), Color = Color3.fromRGB(200, 30, 40), Name = "Ribbon"})] = CFrame.new(0, 0.78, 0) * A(0, 0, 90)
 		elseif k == "cap" then
-			offs[x({Size = Vector3.new(2.66, 0.7, 1.6), Color = c, Name = "Cap"})] = CFrame.new(0, 0.7, 0)
-			offs[x({Size = Vector3.new(1.6, 0.15, 1.0), Color = c, Name = "Visor"})] = CFrame.new(0, 0.4, 1.1)
+			offs[x({Size = Vector3.new(1.36, 0.42, 1.36), Color = c, Name = "Cap"})] = CFrame.new(0, 0.55, 0)
+			offs[x({Size = Vector3.new(1.0, 0.1, 0.6), Color = c, Name = "Visor"})] = CFrame.new(0, 0.38, 0.85)
 		end
 	end
 	if spec.glasses then
-		for _, sx in {-0.42, 0.42} do
-			offs[x({Size = Vector3.new(0.55, 0.45, 0.08), Color = Color3.fromRGB(20, 20, 20), Transparency = 0.15, Name = "Lens"})] = CFrame.new(sx, 0.12, 0.66)
+		for _, sx in {-0.26, 0.26} do
+			offs[x({Size = Vector3.new(0.4, 0.3, 0.06), Color = Color3.fromRGB(20, 20, 20), Transparency = 0.35, Name = "Lens"})] = CFrame.new(sx, 0.12, 0.64)
 		end
-		offs[x({Size = Vector3.new(1.4, 0.07, 0.07), Color = Color3.fromRGB(20, 20, 20), Name = "Bridge"})] = CFrame.new(0, 0.2, 0.67)
+		offs[x({Size = Vector3.new(1.0, 0.05, 0.05), Color = Color3.fromRGB(20, 20, 20), Name = "Bridge"})] = CFrame.new(0, 0.2, 0.65)
 	end
 	for p, o in offs do p:SetAttribute("ox", o) end
 	S._offs = S._offs or {}
@@ -248,7 +248,7 @@ end
 function S.cam(pos, look, fov)
 	local c = workspace.CurrentCamera
 	c.FieldOfView = fov or 50
-	c.CFrame = CFrame.lookAt(pos, look) * CFrame.Angles(0, 0, math.rad(-90))
+	c.CFrame = CFrame.lookAt(pos, look) * CFrame.Angles(0, 0, math.rad(90))
 	return c
 end
 

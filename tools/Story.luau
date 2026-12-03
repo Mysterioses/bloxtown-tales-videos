@@ -186,7 +186,7 @@ function S.pose(m, cf, pose)
 	end
 	local head = m.Head
 	m.FakeHead.CFrame = head.CFrame * CFrame.new(0, 0.05, 0)
-	for p, o in S._offs[m] do p.CFrame = m.FakeHead.CFrame * o end
+	for p, o in S._offs[m] do p.CFrame = m.FakeHead.CFrame * CFrame.Angles(0, math.pi, 0) * o end
 	return m
 end
 
